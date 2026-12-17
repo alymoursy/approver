@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+build/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+api_key
+personal.json
+scope.json
+*.log
+Approver.prebuilt
+Approver.zip
